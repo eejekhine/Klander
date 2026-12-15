@@ -30,7 +30,7 @@ export default function Onboarding({ data, user }) {
       <div><h2 style={{ fontSize: 20 }}>Set up your profile</h2>
         <p className="muted small" style={{ marginTop: 6 }}>Friends will find you by your username.</p></div>
       <label className="field"><span>Username</span>
-        <input id="ob-username" className="input" value={username} onChange={e => setUsername(e.target.value.trim())} autoCapitalize="none" autoCorrect="off" placeholder="e.g. ethan_j" required />
+        <input id="ob-username" className="input" value={username} onChange={e => setUsername(e.target.value.trim())} autoCapitalize="none" autoCorrect="off" placeholder="your_username" required />
       </label>
       <label className="field"><span>Display name</span>
         <input id="ob-name" className="input" value={displayName} onChange={e => setDisplayName(e.target.value)} placeholder="e.g. Ethan" />
