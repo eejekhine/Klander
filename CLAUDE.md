@@ -21,7 +21,7 @@ Read STATUS.md at the start of every session. When I say "wrap up", update STATU
 - Test before telling me something works. Say plainly what wasn't tested.
 
 ## Hard rules
-- This repo is public. Never commit secrets, user IDs, employer names or personal data. Use Supabase function secrets for those.
+- This repo is public. Never commit secrets, API keys, user or account IDs, or my employer's name. Use Supabase function secrets for those. My name and email are fine.
 - Ask before deleting data, dropping/altering tables, or running any destructive SQL (DELETE, DROP, TRUNCATE, UPDATE without WHERE).
 - Never send emails or messages to real users.
 - I add API keys and secrets myself. Never ask for or print the Gemini key, service-role key, Google client secret or any secret value. Refer to them by name only.
